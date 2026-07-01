@@ -16,7 +16,7 @@ const RoomProvider = ({children}) => {
  
   useEffect(()=>{
     setTotal(Number(adulti[0])+Number(copil[0]))
-  });
+  },[adulti, copil]);
 
   // console.log(total)
 

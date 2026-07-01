@@ -44,7 +44,7 @@ const RoomDetails = () => {
           <div className="w-full h-full lg:w-[60%] px-6">
           <h2 className="h2">{name}</h2>
           <p className="mb-8">{description}</p>
-          <img className="mb-8" src={imageLg} alt=''/>
+          <img className="mb-8" src={imageLg} alt='ceva'/>
           {/* facilitatile */}
 
           <div className="mt-12">

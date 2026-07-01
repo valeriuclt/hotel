@@ -14,7 +14,7 @@ const {id, name, image, size, maxPerson,description, price}=room;
     <div className='overflow-hidden'>
       <img 
       className='group-hover:scale-110 transition-all duration-300 w-full '
-       src={image} alt='' 
+       src={image} alt='ceva' 
        />
     </div>
       

@@ -6,7 +6,7 @@ const Footer = () => {
   return (
     <footer className="bg-primary py-8">
       <div className="container mx-auto text-white flex justify-between">
-       <a>
+       <a href="/">
         <img src={LogoWhite} alt="logo-ul" /></a>
         Copyright &copy; 2023 
       </div>
